@@ -1,1 +1,2 @@
-export type Rol = "client" | "admin";
+//Roles
+export type Rol = "admin" | "client";

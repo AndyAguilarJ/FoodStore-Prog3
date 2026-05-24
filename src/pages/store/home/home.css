@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+}
+
+/* Sidebar */
+aside {
+    width: 200px;
+    background: #f4f4f4;
+    padding: 20px;
+    border-right: 1px solid #ddd;
+}
+
+aside h2 {
+    margin-bottom: 10px;
+}
+
+aside ul {
+    list-style: none;
+    padding: 0;
+}
+
+aside li {
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+aside li:hover {
+    color: #ff6347;
+}
+
+/* Main */
+main {
+    flex: 1;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header a {
+    text-decoration: none;
+    background: #ff6347;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+/* Buscador */
+#buscador {
+    width: 100%;
+    padding: 10px;
+    margin: 20px 0;
+}
+
+/* Productos */
+#contenedor-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+article {
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 10px;
+    background: white;
+}
+
+article img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+article h3 {
+    margin: 10px 0;
+}
+
+article button {
+    width: 100%;
+    padding: 10px;
+    background: #ff6347;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+article button:hover {
+    background: #e5533d;
+}

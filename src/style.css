@@ -1,0 +1,141 @@
+/* VARIABLES (mismas del login) */
+:root {
+  --color-primario: #ff6347;
+  --color-fondo: #f0f0f0;
+  --color-texto: #333;
+  --color-blanco: #fff;
+  --color-borde: #ddd;
+  --color-focus: #ff4500;
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--color-fondo);
+}
+
+/* HEADER */
+header {
+  background: var(--color-primario);
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+/* LAYOUT */
+main {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+}
+
+/* CATEGORIAS */
+aside {
+  width: 200px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+aside ul {
+  list-style: none;
+}
+
+aside li {
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+aside li:hover {
+  color: var(--color-primario);
+}
+
+/* PRODUCTOS */
+#contenedor-productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  flex: 1;
+}
+
+/* TARJETA */
+article {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+article img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+article h3 {
+  margin: 10px 0;
+}
+
+article p {
+  font-size: 14px;
+  color: var(--color-texto);
+}
+
+/* BOTONES */
+button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background: var(--color-primario);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--color-focus);
+}
+
+/* BUSCADOR */
+form {
+  margin-bottom: 20px;
+}
+
+input[type="text"],
+input[type="search"] {
+  padding: 8px;
+  width: 70%;
+  border-radius: 5px;
+  border: 1px solid var(--color-borde);
+}
+
+/* CARRITO */
+#cart-container article {
+  text-align: left;
+}
+
+#total {
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+/* MENSAJES */
+p {
+  margin-top: 10px;
+}

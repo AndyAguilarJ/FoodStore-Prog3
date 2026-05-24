@@ -1,0 +1,62 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    background: #ff6347;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    background: rgba(255,255,255,0.2);
+    padding: 8px;
+    border-radius: 5px;
+}
+
+/* Main */
+main {
+    padding: 20px;
+}
+
+/* Items */
+#cart-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+article {
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 10px;
+    background: #fff;
+}
+
+article h3 {
+    margin: 0 0 10px;
+}
+
+article button {
+    margin-top: 10px;
+    padding: 8px;
+    background: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Total */
+.total {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
